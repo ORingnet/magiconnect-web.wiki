@@ -1,5 +1,5 @@
 ## Server info
-- origin: `http://some-where.com/api`  
+- origin: `http://211.75.8.115:18085/api`  
 
 
 ## Overview
