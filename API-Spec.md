@@ -4,21 +4,28 @@
 
 ## Overview
 
-**01-01** List devices  
+**01-01** Get account info from PaaS
 ```
-[GET] /devices?name=my-device
+[GET] /v1/account_info/
 ```
 **01-02** Create a device  
 ```
-[POST] /devices
+[POST] /v1/machines/
 ```
-**02-01** Get a device  
+**02-01** Get all of machines from this account   
 ```
+[GET] /v1/machines/ 
+[GET] /devices/:device-id
+```
+
+**02-01** Get all of machines from this account   
+```
+[GET] /v1/machines/ 
 [GET] /devices/:device-id
 ```
 
 
-### 01-01 List devices
+### 03-01 List devices
 `[GET]` `/devices?name=my-device`  
 Request query  
 - name: find device by name
