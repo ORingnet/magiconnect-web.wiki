@@ -8,14 +8,41 @@
 ```
 [GET] /v1/account_info/
 ```
-**01-02** Create a device  
+Response body  
+```json
+{
+    "acc_name": "OringDemo", 
+    "user_name": "FelixLiu", 
+    "acc_mail": "Felixliu@oringnet.com", 
+    "acc_identity": "administrator"
+}
 ```
-[POST] /v1/machines/
+**02-01** Get all of machines from this account 
 ```
-**02-01** Get all of machines from this account   
+[GET] /v1/machines/
 ```
-[GET] /v1/machines/ 
-[GET] /devices/:device-id
+Response body  
+```json
+{
+    "demo_mach_gateway": {
+        "mach_connBy": "None", 
+        "mach_status": "On-Line", 
+        "mach_id": "SkS5_t9PM", 
+        "mach_name": "IMG-4312-4G", 
+        "mach_descr": "IMG-4312-4G, EU Band", 
+        "mach_LngLat": "0,0"},
+    "demo_mach_xxxx": {
+        "mach_connBy": "None", 
+        "mach_status": "On-Line", 
+        "mach_id": "I am uniqueness", 
+        "mach_name": "IMG-4312-4G", 
+        "mach_descr": "IMG-4312-4G, EU Band", 
+        "mach_LngLat": "0,0"}
+}
+```
+**02-02** Add machines   
+```
+[POST] /v1/machines/ 
 ```
 
 **02-01** Get all of machines from this account   
