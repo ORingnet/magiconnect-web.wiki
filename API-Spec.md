@@ -184,7 +184,7 @@ Example Response body
     "mach_city":"xxxx"
   },
   "demo_mach_xxxx": {
-    "mach_connBy": "None", 
+    "mach_connBy": "felixliu@oringnet.com", 
     "mach_status": "Change to Connected", 
     "mach_id": "I am uniqueness", 
     "mach_name": "xxxx", 
@@ -225,7 +225,7 @@ Example Response body
     "mach_city":"xxxx"
   },
   "demo_mach_xxxx": {
-    "mach_connBy": "None", 
+    "mach_connBy": "back to None", 
     "mach_status": "Change to Disconnect", 
     "mach_id": "I am uniqueness", 
     "mach_name": "xxxx", 
