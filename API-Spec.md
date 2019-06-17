@@ -47,7 +47,8 @@ Response body
 [POST] /v1/machines/ 
 ```
 
-Example Request Body  xxxx
+Example Request Body  
+xxxx
 ```
 {
   "mach_name":"xxxx"
