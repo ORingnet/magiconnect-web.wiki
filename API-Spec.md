@@ -143,6 +143,44 @@ Example Response Body
 }
 ```
 
+Example Response body  
+```json
+{
+  "demo_mach_gateway": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "SkS5_t9PM", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx"
+  },
+  "demo_mach_oooo": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "I am uniqueness", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx"
+  },
+  "demo_mach_xxxx": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id":"old mach_id",  
+    "mach_mac_address":"new address",
+    "mach_connect_type":"new connect type",
+    "mach_LngLat":"new Lng & Lat",
+    "mach_descr":"new descr",
+    "mach_country":"new country",
+    "mach_city":"new city",
+    "mach_sn":"new sn"
+  }
+}
+```
+
 **03-03** delete mach_id of machine information
 ```
 [DELETE] /v1/machines/:mach_id
