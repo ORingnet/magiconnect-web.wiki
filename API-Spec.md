@@ -24,20 +24,22 @@ Response body
 Response body  
 ```json
 {
-    "demo_mach_gateway": {
-        "mach_connBy": "None", 
-        "mach_status": "On-Line", 
-        "mach_id": "SkS5_t9PM", 
-        "mach_name": "IMG-4312-4G", 
-        "mach_descr": "IMG-4312-4G, EU Band", 
-        "mach_LngLat": "0,0"},
-    "demo_mach_xxxx": {
-        "mach_connBy": "None", 
-        "mach_status": "On-Line", 
-        "mach_id": "I am uniqueness", 
-        "mach_name": "IMG-4312-4G", 
-        "mach_descr": "IMG-4312-4G, EU Band", 
-        "mach_LngLat": "0,0"}
+  "demo_mach_gateway": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "SkS5_t9PM", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0"
+  },
+  "demo_mach_xxxx": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "I am uniqueness", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0"
+  }
 }
 ```
 **02-02** Add machines   
@@ -45,6 +47,19 @@ Response body
 [POST] /v1/machines/ 
 ```
 
+Example Request Body  xxxx
+```
+{
+  "mach_name":"xxxx"
+	"mach_mac_address":"xxxx"
+	"mach_connect_type":"xxxx"
+	"mach_latitude_longitude":"xxxx"
+	"mach_descr":"xxxx"
+	"mach_country":"xxxx"
+	"mach_city":"xxxx"
+	"mach_sn":"xxxx"
+}
+```
 **02-01** Get all of machines from this account   
 ```
 [GET] /v1/machines/ 
