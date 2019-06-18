@@ -14,7 +14,7 @@ Response body
     "acc_name": "OringDemo", 
     "user_name": "FelixLiu", 
     "acc_mail": "Felixliu@oringnet.com", 
-    "acc_identity": "administrator"
+    "acc_identity": "admin"
 }
 ```
 **02-01** Get all of machines
