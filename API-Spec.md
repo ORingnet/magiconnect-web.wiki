@@ -1,5 +1,5 @@
 ## Server info
-- origin: `http://211.75.8.115:18087/api`  
+- origin: `http://211.75.8.115:18085/api`  
 
 
 ## Overview
@@ -11,10 +11,10 @@
 Response body  
 ```json
 {
-    "acc_name": "OringDemo", 
-    "user_name": "FelixLiu", 
-    "acc_mail": "Felixliu@oringnet.com", 
-    "acc_identity": "admin"
+  "acc_name": "OringDemo", 
+  "user_name": "FelixLiu", 
+  "acc_mail": "Felixliu@oringnet.com", 
+  "acc_identity": "admin"
 }
 ```
 **02-01** Get all of machines
@@ -128,7 +128,7 @@ Example Response Body
 [POST] /v1/machines/:mach_id
 ```
 
-Example Response Body
+Example Request Body
 ```
 {
   "mach_id":"old mach_id", 
@@ -234,7 +234,7 @@ Example Response body
 }
 ```
 
-**05-01** disconnect mach_id of machine
+**04-02** disconnect mach_id of machine
 ```
 [GET] /v1/machines/:mach_id/disconnect
 ```
@@ -271,6 +271,198 @@ Example Response body
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
     "mach_city":"xxxx"
+  }
+}
+```
+
+**05-01** Get all of devices from mach_id of machines
+```
+[GET] /v1/machines/:mach_id/devices
+```
+
+Example Response Body
+```
+{
+  "device_id_1":{
+    "device_name" : "demo_device",
+    "device_ip" : "192.168.0.1",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Demo For MagiConnect",
+    "device_info":"Info for demo device",
+    "device_proto":"9999",
+    "mach_id" : "SkS5_t9PM"
+  },
+  "device_id_2":{
+    "device_name" : "demo_camera",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for camera",
+    "device_info":"Info for camera",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  }
+}
+```
+
+**05-02** Add a devices from mach_id of machines
+```
+[POST] /v1/machines/:mach_id/devices
+```
+
+Example Request Body
+```
+{
+  "device_name" : "new_device",
+  "device_ip" : "192.168.0.2",
+  "device_mask":"255.255.255.0",
+  "device_descr":"Description for new device",
+  "device_info":"Info for new device",
+  "device_proto":"8888",
+  "mach_id" : "SkS5_t9PM"
+}
+```
+
+Example Response body
+```json
+{
+  "device_id_1":{
+    "device_name" : "demo_device",
+    "device_ip" : "192.168.0.1",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Demo For MagiConnect",
+    "device_info":"Info for demo device",
+    "device_proto":"9999",
+    "mach_id" : "SkS5_t9PM"
+  },
+  "device_id_2":{
+    "device_name" : "demo_camera",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for camera",
+    "device_info":"Info for camera",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  }
+  "device_id_3_by_backend_give":{
+    "device_name" : "new_device",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for new device",
+    "device_info":"Info for new device",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  }
+}
+```
+
+**05-03** delete mach_id of machine information
+```
+[DELETE] /v1/machines/:mach_id/devices
+```
+
+Example Response Body
+```
+{
+  "msg":"ok"
+}
+```
+
+**06-01** Get devices_id of devices from mach_id of machines
+```
+[GET] /v1/machines/:mach_id/devices/:device_id
+```
+
+Example Response Body
+```
+{
+  "device_name" : "demo_device",
+  "device_ip" : "192.168.0.1",
+  "device_mask":"255.255.255.0",
+  "device_descr":"Demo For MagiConnect",
+  "device_info":"Info for demo device",
+  "device_proto":"9999",
+  "mach_id" : "SkS5_t9PM",
+  "device_id": "device_id"
+}
+```
+
+**06-02** modify devices_id of devices from mach_id of machines
+```
+[POST] /v1/machines/:mach_id/devices/:device_id
+```
+
+Example Request Body
+```
+{
+  "device_name" : "modify_device_name",
+  "device_ip" : "modify_ip",
+  "device_mask":"modify_mask",
+  "device_descr":"Description for modify device",
+  "device_info":"Info for modify device",
+  "device_proto":"8888",
+  "mach_id" : "SkS5_t9PM",
+  "device_id": "device_id"
+}
+```
+
+Example Response body
+```json
+{
+  "device_id_1":{
+    "device_name" : "demo_device",
+    "device_ip" : "192.168.0.1",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Demo For MagiConnect",
+    "device_info":"Info for demo device",
+    "device_proto":"9999",
+    "mach_id" : "SkS5_t9PM"
+  },
+  "device_id_2":{
+    "device_name" : "demo_camera",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for camera",
+    "device_info":"Info for camera",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  }
+  "device_id":{
+    "device_name" : "modify_device_name",
+    "device_ip" : "modify_ip",
+    "device_mask":"modify_mask",
+    "device_descr":"Description for modify device",
+    "device_info":"Info for modify device",
+    "device_proto":"8888",
+    "device_id": "device_id"
+  }
+}
+```
+
+**06-03** delete devices_id of devices from mach_id of machines
+```
+[DELETE] /v1/machines/:mach_id/devices/:device_id
+```
+
+Example Response body
+```json
+{
+  "device_id_1":{
+    "device_name" : "demo_device",
+    "device_ip" : "192.168.0.1",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Demo For MagiConnect",
+    "device_info":"Info for demo device",
+    "device_proto":"9999",
+    "mach_id" : "SkS5_t9PM"
+  },
+  "device_id_2":{
+    "device_name" : "demo_camera",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for camera",
+    "device_info":"Info for camera",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
   }
 }
 ```
