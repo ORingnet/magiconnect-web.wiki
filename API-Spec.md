@@ -332,7 +332,7 @@ Example Request Body
 ```
 {
   "device_name" : "new_device",
-  "device_ip" : "192.168.0.2",
+  "device_ip" : "192.168.0.3",
   "device_mask":"255.255.255.0",
   "device_descr":"Description for new device",
   "device_info":"Info for new device",
@@ -388,8 +388,8 @@ Example Response Body
   "device_descr":"Demo For MagiConnect",
   "device_info":"Info for demo device",
   "device_proto":"9999",
-  "mach_id" : "SkS5_t9PM",
-  "device_id": "device_id"
+  "device_id": "device_id",
+  "mach_id" : "SkS5_t9PM"
 }
 ```
 
@@ -407,8 +407,8 @@ Example Request Body
   "device_descr":"Description for modify device",
   "device_info":"Info for modify device",
   "device_proto":"8888",
-  "mach_id" : "SkS5_t9PM",
-  "device_id": "device_id"
+  "device_id": "device_id",
+  "mach_id" : "SkS5_t9PM"
 }
 ```
 
@@ -422,6 +422,7 @@ Example Response body
     "device_descr":"Demo For MagiConnect",
     "device_info":"Info for demo device",
     "device_proto":"9999",
+    "device_id": "device_id_1",
     "mach_id" : "SkS5_t9PM"
   },
   "device_id_2":{
@@ -431,6 +432,7 @@ Example Response body
     "device_descr":"Description for camera",
     "device_info":"Info for camera",
     "device_proto":"8888",
+    "device_id": "device_id_2",
     "mach_id" : "SkS5_t9PM"
   },
   "device_id":{
@@ -440,7 +442,8 @@ Example Response body
     "device_descr":"Description for modify device",
     "device_info":"Info for modify device",
     "device_proto":"8888",
-    "device_id": "device_id"
+    "device_id": "device_id",
+    "mach_id" : "SkS5_t9PM"
   }
 }
 ```
@@ -460,6 +463,7 @@ Example Response body
     "device_descr":"Demo For MagiConnect",
     "device_info":"Info for demo device",
     "device_proto":"9999",
+    "device_id": "device_id_1",
     "mach_id" : "SkS5_t9PM"
   },
   "device_id_2":{
@@ -469,6 +473,7 @@ Example Response body
     "device_descr":"Description for camera",
     "device_info":"Info for camera",
     "device_proto":"8888",
+    "device_id": "device_id_2",
     "mach_id" : "SkS5_t9PM"
   }
 }
