@@ -189,7 +189,26 @@ Example Response body
 Example Response Body
 ```
 {
-  "msg":"ok"
+  "demo_mach_gateway": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "SkS5_t9PM", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx"
+  },
+  "demo_mach_oooo": {
+    "mach_connBy": "None", 
+    "mach_status": "On-Line", 
+    "mach_id": "I am uniqueness", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx"
+  }
 }
 ```
 
@@ -345,25 +364,13 @@ Example Response body
   }
   "device_id_3_by_backend_give":{
     "device_name" : "new_device",
-    "device_ip" : "192.168.0.2",
+    "device_ip" : "192.168.0.3",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for new device",
     "device_info":"Info for new device",
     "device_proto":"8888",
     "mach_id" : "SkS5_t9PM"
   }
-}
-```
-
-**05-03** delete mach_id of machine information
-```
-[DELETE] /v1/machines/:mach_id/devices
-```
-
-Example Response Body
-```
-{
-  "msg":"ok"
 }
 ```
 
