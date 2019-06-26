@@ -11,9 +11,9 @@
 Response body  
 ```json
 {
-  "acc_name": "OringDemo", 
-  "user_name": "FelixLiu", 
-  "acc_mail": "Felixliu@oringnet.com", 
+  "acc_name": "Felixliu", 
+  "user_name": "Felix", 
+  "acc_mail": "starwish110@gmail.com", 
   "acc_identity": "admin"
 }
 ```
