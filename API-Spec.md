@@ -361,7 +361,7 @@ Example Response body
     "device_info":"Info for camera",
     "device_proto":"8888",
     "mach_id" : "SkS5_t9PM"
-  }
+  },
   "device_id_3_by_backend_give":{
     "device_name" : "new_device",
     "device_ip" : "192.168.0.3",
@@ -432,7 +432,7 @@ Example Response body
     "device_info":"Info for camera",
     "device_proto":"8888",
     "mach_id" : "SkS5_t9PM"
-  }
+  },
   "device_id":{
     "device_name" : "modify_device_name",
     "device_ip" : "modify_ip",
