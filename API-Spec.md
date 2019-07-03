@@ -478,3 +478,161 @@ Example Response body
   }
 }
 ```
+
+**07-01** login and redirect to PaaS for Oauth 2.0
+```
+[GET] /login
+```
+
+Example Response body
+```json
+redirect to index.html
+```
+
+**07-02** logout and redirect to MagiConnet home page
+```
+[GET] /logout
+```
+
+Example Response body
+```json
+redirect to home.html
+```
+
+**08-01** Get log of machines
+```
+[GET] /v1/machines/:mach_id/log
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:36:22.305": {
+    "timestamp": "2017-12-14 23:36:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by plutolin@oringnet.com", 
+  },
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by plutolin@oringnet.com", 
+  },
+  "2017-12-15 09:37:22.305": {
+    "timestamp": "2017-12-15 09:37:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by felixliu@oringnet.com", 
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by felixliu@oringnet.com", 
+  }
+}
+```
+
+**08-02** Download log of machines
+```
+[GET] /v1/machines/:mach_id/log/download
+```
+
+Example Response Body
+```
+Download the filename of last timestamp
+example: 2017-12-15 11:37:22.305.tar
+```
+
+**09-01** Get Note of account
+```
+[GET] /v1/account_info/:acc_mail/note
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:36:22.305": {
+    "timestamp": "2017-12-14 23:36:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by plutolin@oringnet.com", 
+  },
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by plutolin@oringnet.com", 
+  },
+  "2017-12-15 09:37:22.305": {
+    "timestamp": "2017-12-15 09:37:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by felixliu@oringnet.com", 
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by felixliu@oringnet.com", 
+  }
+}
+```
+
+**09-02** Download Note of account
+```
+[GET] /v1/account_info/:acc_mail/note/download
+```
+
+Example Response Body
+```
+Download the filename of last timestamp
+example: 2017-12-15 11:37:22.305.tar
+```
+
+**10-01** Get News of MagiConnect
+```
+[GET] /v1/news
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:36:22.305": {
+    "timestamp": "2017-12-14 23:36:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by plutolin@oringnet.com", 
+  },
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by plutolin@oringnet.com", 
+  },
+  "2017-12-15 09:37:22.305": {
+    "timestamp": "2017-12-15 09:37:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by felixliu@oringnet.com", 
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "disconnect", 
+    "msg": "disconnect by felixliu@oringnet.com", 
+  }
+}
+```
+
+**10-02** Download News of MagiConnect
+```
+[GET] /v1/news/download
+```
+
+Example Response Body
+```
+Download the filename of last timestamp
+example: 2017-12-15 11:37:22.305.tar
+```
