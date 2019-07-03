@@ -32,7 +32,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
@@ -42,7 +43,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   }
 }
 ```
@@ -62,7 +64,8 @@ Example Request Body
   "mach_descr":"xxxx",
   "mach_country":"xxxx",
   "mach_city":"xxxx",
-  "mach_sn":"xxxx"
+  "mach_sn":"xxxx",
+  "mach_remark":"ooooo"
 }
 ```
 
@@ -77,7 +80,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
@@ -87,7 +91,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
@@ -97,7 +102,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   }
 }
 ```
@@ -119,7 +125,8 @@ Example Response Body
   "mach_descr":"xxxx",
   "mach_country":"xxxx",
   "mach_city":"xxxx",
-  "mach_sn":"xxxx"
+  "mach_sn":"xxxx",
+  "mach_remark":"ooooo"
 }
 ```
 
@@ -139,7 +146,8 @@ Example Request Body
   "mach_descr":"new descr",
   "mach_country":"new country",
   "mach_city":"new city",
-  "mach_sn":"new sn"
+  "mach_sn":"new sn",
+  "mach_remark":"ooooo"
 }
 ```
 
@@ -154,7 +162,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
@@ -164,7 +173,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
@@ -176,7 +186,8 @@ Example Response body
     "mach_descr":"new descr",
     "mach_country":"new country",
     "mach_city":"new city",
-    "mach_sn":"new sn"
+    "mach_sn":"new sn",
+    "mach_remark":"new ooooo"
   }
 }
 ```
@@ -197,7 +208,8 @@ Example Response Body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
@@ -207,7 +219,8 @@ Example Response Body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   }
 }
 ```
@@ -228,7 +241,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
@@ -238,7 +252,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "felixliu@oringnet.com", 
@@ -248,7 +263,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   }
 }
 ```
@@ -269,7 +285,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
@@ -279,7 +296,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "back to None", 
@@ -289,7 +307,8 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
-    "mach_city":"xxxx"
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
   }
 }
 ```
@@ -501,7 +520,7 @@ redirect to home.html
 
 **08-01** Get log of machines
 ```
-[GET] /v1/machines/:mach_id/log
+[GET] /v1/machines/:mach_id/logs
 ```
 
 Example Response Body
@@ -536,18 +555,18 @@ Example Response Body
 
 **08-02** Download log of machines
 ```
-[GET] /v1/machines/:mach_id/log/download
+[GET] /v1/machines/:mach_id/logs/download
 ```
 
 Example Response Body
 ```
 Download the filename of last timestamp
-example: 2017-12-15 11:37:22.305.tar
+example: Log_2017-12-15_11:37:22.305.tar
 ```
 
 **09-01** Get Note of account
 ```
-[GET] /v1/account_info/:acc_mail/note
+[GET] /v1/account_info/:acc_mail/notes
 ```
 
 Example Response Body
@@ -582,13 +601,13 @@ Example Response Body
 
 **09-02** Download Note of account
 ```
-[GET] /v1/account_info/:acc_mail/note/download
+[GET] /v1/account_info/:acc_mail/notes/download
 ```
 
 Example Response Body
 ```
 Download the filename of last timestamp
-example: 2017-12-15 11:37:22.305.tar
+example: Note_2017-12-15_11:37:22.305.tar
 ```
 
 **10-01** Get News of MagiConnect
@@ -634,5 +653,5 @@ Example Response Body
 Example Response Body
 ```
 Download the filename of last timestamp
-example: 2017-12-15 11:37:22.305.tar
+example: News_2017-12-15_11:37:22.305.tar
 ```
