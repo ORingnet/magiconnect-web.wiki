@@ -529,8 +529,8 @@ Example Response Body
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
-    "action": "Add", 
-    "msg": "Add by plutolin@oringnet.com", 
+    "action": "add", 
+    "msg": "add by plutolin@oringnet.com", 
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
@@ -570,7 +570,7 @@ Download the filename of last timestamp
 example: Log_2017-12-15_11:37:22.305.tar
 ```
 
-**08-03** Get filter log of machines (machine log include below 5 action or more)
+**08-03** Get filter log of machines
 ```
 [GET] /v1/machines/:mach_id/logs?level=info&action=connect
 ```
@@ -587,9 +587,9 @@ Example Response Body
 }
 ```
 
-**09-01** Get Note of account
+**09-01** Get Note of account (account notes include below 2 action or more)
 ```
-[GET] /v1/account_info/:acc_mail/notes(account notes include below 2 action or more)
+[GET] /v1/account_info/:acc_mail/notes
 ```
 
 Example Response Body
@@ -621,7 +621,7 @@ Download the filename of last timestamp
 example: Note_2017-12-15_11:37:22.305.tar
 ```
 
-**09-03** Get filter notes of account (account notes include below 2 action or more)
+**09-03** Get filter notes of account
 ```
 [GET] /v1/account_info/:acc_mail/notes?level=info&action=login
 ```
@@ -633,7 +633,7 @@ Example Response Body
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "login", 
-    "msg": "connect by plutolin@oringnet.com", 
+    "msg": "plutolin@oringnet.com login", 
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
@@ -644,7 +644,7 @@ Example Response Body
 }
 ```
 
-**10-01** Get News of MagiConnect(MagiConnect system include below 4 action or more)
+**10-01** Get News of MagiConnect (MagiConnect system include below 4 action or more)
 ```
 [GET] /v1/news
 ```
@@ -656,13 +656,13 @@ Example Response Body
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
     "action": "release", 
-    "msg": "release new feature xxx", 
+    "msg": "release new feature xxx at 2017-12-12 00:00:00", 
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "fix", 
-    "msg": "bug fix xxx feature", 
+    "msg": "bug fix xxx feature at 2017-12-13 00:00:00", 
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
@@ -691,7 +691,7 @@ Download the filename of last timestamp
 example: News_2017-12-15_11:37:22.305.tar
 ```
 
-**10-03** Get filter News of MagiConnect system (MagiConnect system include below 4 action or more)
+**10-03** Get filter News of MagiConnect system
 ```
 [GET] /v1/news?level=info&action=release
 ```
