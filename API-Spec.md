@@ -518,7 +518,7 @@ Example Response body
 redirect to home.html
 ```
 
-**08-01** Get log of machines
+**08-01** Get log of machines (machine log include below 5 action or more)
 ```
 [GET] /v1/machines/:mach_id/logs
 ```
@@ -529,26 +529,32 @@ Example Response Body
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by plutolin@oringnet.com", 
+    "action": "Add", 
+    "msg": "Add by plutolin@oringnet.com", 
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by plutolin@oringnet.com", 
+    "action": "connect", 
+    "msg": "connect by plutolin@oringnet.com", 
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
     "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by felixliu@oringnet.com", 
+    "action": "disconnect", 
+    "msg": "disconnect by plutolin@oringnet.com", 
+  },
+  "2017-12-15 10:37:22.305": {
+    "timestamp": "2017-12-15 10:37:22.305",
+    "level" : "INFO"
+    "action": "updata", 
+    "msg": "update by plutolin@oringnet.com", 
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by felixliu@oringnet.com", 
+    "action": "delete", 
+    "msg": "delete by felixliu@oringnet.com", 
   }
 }
 ```
@@ -564,9 +570,26 @@ Download the filename of last timestamp
 example: Log_2017-12-15_11:37:22.305.tar
 ```
 
+**08-03** Get filter log of machines (machine log include below 5 action or more)
+```
+[GET] /v1/machines/:mach_id/logs?level=info&action=connect
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "connect", 
+    "msg": "connect by plutolin@oringnet.com", 
+  }
+}
+```
+
 **09-01** Get Note of account
 ```
-[GET] /v1/account_info/:acc_mail/notes
+[GET] /v1/account_info/:acc_mail/notes(account notes include below 2 action or more)
 ```
 
 Example Response Body
@@ -575,26 +598,14 @@ Example Response Body
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by plutolin@oringnet.com", 
-  },
-  "2017-12-14 23:37:22.305": {
-    "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by plutolin@oringnet.com", 
-  },
-  "2017-12-15 09:37:22.305": {
-    "timestamp": "2017-12-15 09:37:22.305",
-    "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by felixliu@oringnet.com", 
+    "action": "login", 
+    "msg": "plutolin@oringnet.com login", 
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by felixliu@oringnet.com", 
+    "action": "logout", 
+    "msg": "plutolin@oringnet.com logout", 
   }
 }
 ```
@@ -610,7 +621,30 @@ Download the filename of last timestamp
 example: Note_2017-12-15_11:37:22.305.tar
 ```
 
-**10-01** Get News of MagiConnect
+**09-03** Get filter notes of account (account notes include below 2 action or more)
+```
+[GET] /v1/account_info/:acc_mail/notes?level=info&action=login
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "login", 
+    "msg": "connect by plutolin@oringnet.com", 
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "login", 
+    "msg": "plutolin@oringnet.com login", 
+  }
+}
+```
+
+**10-01** Get News of MagiConnect(MagiConnect system include below 4 action or more)
 ```
 [GET] /v1/news
 ```
@@ -621,29 +655,30 @@ Example Response Body
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by plutolin@oringnet.com", 
+    "action": "release", 
+    "msg": "release new feature xxx", 
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by plutolin@oringnet.com", 
+    "action": "fix", 
+    "msg": "bug fix xxx feature", 
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
     "level" : "INFO"
-    "action": "connect", 
-    "msg": "connect by felixliu@oringnet.com", 
+    "action": "alarm", 
+    "msg": "system alarm xxxxx event", 
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
-    "action": "disconnect", 
-    "msg": "disconnect by felixliu@oringnet.com", 
+    "action": "maintain", 
+    "msg": "system maintain start at 2017-12-21 00:00:00", 
   }
 }
 ```
+
 
 **10-02** Download News of MagiConnect
 ```
@@ -654,4 +689,27 @@ Example Response Body
 ```
 Download the filename of last timestamp
 example: News_2017-12-15_11:37:22.305.tar
+```
+
+**10-03** Get filter News of MagiConnect system (MagiConnect system include below 4 action or more)
+```
+[GET] /v1/news?level=info&action=release
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "release", 
+    "msg": "release new feature xxx", 
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "release", 
+    "msg": "release new feature xxx", 
+  }
+}
 ```
