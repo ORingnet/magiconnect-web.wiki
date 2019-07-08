@@ -109,7 +109,7 @@ Example Response body
 ```
 
 
-**03-01** Get mach_id of machine information
+**03-01** Get information about machine mach_id
 ```
 [GET] /v1/machines/:mach_id
 ```
@@ -130,7 +130,7 @@ Example Response Body
 }
 ```
 
-**03-02** modify mach_id of machine information
+**03-02** modify information about machine mach_id
 ```
 [POST] /v1/machines/:mach_id
 ```
@@ -192,7 +192,7 @@ Example Response body
 }
 ```
 
-**03-03** delete mach_id of machine information
+**03-03** delete machine about mach_id
 ```
 [DELETE] /v1/machines/:mach_id
 ```
@@ -225,7 +225,7 @@ Example Response Body
 }
 ```
 
-**04-01** connect mach_id of machine
+**04-01** connect machines of mach_id
 ```
 [GET] /v1/machines/:mach_id/connect
 ```
@@ -269,7 +269,7 @@ Example Response body
 }
 ```
 
-**04-02** disconnect mach_id of machine
+**04-02** disconnect machines of mach_id
 ```
 [GET] /v1/machines/:mach_id/disconnect
 ```
@@ -313,7 +313,7 @@ Example Response body
 }
 ```
 
-**05-01** Get all of devices from mach_id of machines
+**05-01** Get all of devices from machines of mach_id
 ```
 [GET] /v1/machines/:mach_id/devices
 ```
@@ -342,7 +342,7 @@ Example Response Body
 }
 ```
 
-**05-02** Add a devices from mach_id of machines
+**05-02** Add a devices from machines of mach_id
 ```
 [POST] /v1/machines/:mach_id/devices
 ```
@@ -393,7 +393,7 @@ Example Response body
 }
 ```
 
-**06-01** Get devices_id of devices from mach_id of machines
+**06-01** Get devices_id of devices from machines of mach_id
 ```
 [GET] /v1/machines/:mach_id/devices/:device_id
 ```
@@ -412,7 +412,7 @@ Example Response Body
 }
 ```
 
-**06-02** modify devices_id of devices from mach_id of machines
+**06-02** modify devices_id of devices from machines of mach_id
 ```
 [POST] /v1/machines/:mach_id/devices/:device_id
 ```
@@ -467,7 +467,7 @@ Example Response body
 }
 ```
 
-**06-03** delete devices_id of devices from mach_id of machines
+**06-03** delete devices_id of devices from machines of mach_id
 ```
 [DELETE] /v1/machines/:mach_id/devices/:device_id
 ```
@@ -518,7 +518,7 @@ Example Response body
 redirect to home.html
 ```
 
-**08-01** Get log of machines (machine log include below 5 action or more)
+**08-01** Get machine log of mach_id (machine log include below 5 action or more)
 ```
 [GET] /v1/machines/:mach_id/logs
 ```
@@ -559,7 +559,7 @@ Example Response Body
 }
 ```
 
-**08-02** Download log of machines
+**08-02** Download machine log of mach_id
 ```
 [GET] /v1/machines/:mach_id/logs/download
 ```
@@ -570,7 +570,7 @@ Download the filename of last timestamp
 example: Log_2017-12-15_11:37:22.305.tar
 ```
 
-**08-03** Get filter log of machines
+**08-03** Get filter machine log of mach_id
 ```
 [GET] /v1/machines/:mach_id/logs?level=info&action=connect
 ```
@@ -587,7 +587,7 @@ Example Response Body
 }
 ```
 
-**09-01** Get Note of account (account notes include below 2 action or more)
+**09-01** Get account notes of acc_mail (account notes include below 2 action or more)
 ```
 [GET] /v1/account_info/:acc_mail/notes
 ```
@@ -610,7 +610,7 @@ Example Response Body
 }
 ```
 
-**09-02** Download Note of account
+**09-02** Download account notes of acc_mail
 ```
 [GET] /v1/account_info/:acc_mail/notes/download
 ```
@@ -621,7 +621,7 @@ Download the filename of last timestamp
 example: Note_2017-12-15_11:37:22.305.tar
 ```
 
-**09-03** Get filter notes of account
+**09-03** Get filter account notes of acc_mail
 ```
 [GET] /v1/account_info/:acc_mail/notes?level=info&action=login
 ```
