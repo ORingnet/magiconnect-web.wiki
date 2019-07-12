@@ -108,6 +108,71 @@ Example Response body
 }
 ```
 
+**02-03** filter machines   
+```
+[POST] /v1/machines?mach_connBy=felixliu@oringnet&mach_status=Off-Line
+```
+```
+[POST] /v1/machines?mach_name=mach_test_1&mach_country=taiwan
+```
+```
+[POST] /v1/machines?mach_name=xxx&mach_connBy=xxx&mach_status=xxx&mach_mac_address=xxx&mach_LngLat=xxx&mach_descr=xxx&mach_country=xxx&mach_city=xxx&mach_remark=xxx
+```
+
+Example Request Body
+```
+{
+  "mach_name":None,
+  "mach_connBy": "felixliu@oringnet", 
+  "mach_status": "Off-Line", 
+  "mach_mac_address":None,
+  "mach_LngLat":None,
+  "mach_descr":None,
+  "mach_country":None,
+  "mach_city":None,
+  "mach_remark":None
+}
+```
+
+Example Response body  
+```json
+{
+  "demo_mach_gateway": {
+    "mach_connBy": "felixliu@oringnet", 
+    "mach_status": "Off-Line", 
+    "mach_id": "SkS5_t9PM", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
+  },
+  "demo_mach_oooo": {
+    "mach_connBy": "felixliu@oringnet", 
+    "mach_status": "Off-Line", 
+    "mach_id": "I am uniqueness", 
+    "mach_name": "IMG-4312-4G", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
+  },
+  "demo_mach_xxxx": {
+    "mach_connBy": "felixliu@oringnet", 
+    "mach_status": "Off-Line", 
+    "mach_id": "I am uniqueness", 
+    "mach_name": "xxxx", 
+    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_LngLat": "0,0",
+    "mach_country":"xxxx",
+    "mach_city":"xxxx",
+    "mach_remark":"ooooo"
+  }
+}
+```
+
 
 **03-01** Get information about machine mach_id
 ```
