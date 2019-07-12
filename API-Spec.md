@@ -637,103 +637,7 @@ Example Response Body
 }
 ```
 
-**09-01** Get account notes of acc_mail (account notes include below 2 action or more)
-```
-[GET] /v1/account_info/:acc_mail/notes
-```
-
-Example Response Body
-```
-{
-  "2017-12-14 23:36:22.305": {
-    "timestamp": "2017-12-14 23:36:22.305",
-    "level" : "INFO"
-    "action": "login", 
-    "msg": "plutolin@oringnet.com login"
-  },
-  "2017-12-15 11:37:22.305": {
-    "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "logout", 
-    "msg": "plutolin@oringnet.com logout"
-  }
-}
-```
-
-**09-02** Download account notes of acc_mail
-```
-[GET] /v1/account_info/:acc_mail/notes/download
-```
-
-Example Response Body
-```
-Download the filename of last timestamp
-example: Note_2017-12-15_11:37:22.305.tar
-```
-
-**09-03** Get filter account notes of acc_mail
-```
-[GET] /v1/account_info/:acc_mail/notes?level=info&action=login&start=YYYYMMDDhhmmss&end=YYYYMMDDhhmmss
-```
-
-Example Response Body
-```
-{
-  "2017-12-14 23:37:22.305": {
-    "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "login", 
-    "msg": "plutolin@oringnet.com login"
-  },
-  "2017-12-15 11:37:22.305": {
-    "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "login", 
-    "msg": "plutolin@oringnet.com login"
-  }
-}
-```
-
-**09-04** Add account notes of acc_mail
-```
-[POST] /v1/account_info/:acc_mail/notes
-```
-
-Example Request Body
-```
-{
-  "timestamp" : "2017-12-15 01:13:22.305",
-  "level" : "INFO",
-  "action": "UserInput",
-  "msg": "test user input"
-}
-```
-
-Example Response Body
-```
-{
-  "2017-12-14 23:37:22.305": {
-    "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "login", 
-    "msg": "plutolin@oringnet.com login" 
-  },
-  "2017-12-15 01:13:22.305": {
-    "timestamp" : "2017-12-15 01:13:22.305",
-    "level" : "INFO",
-    "action": "UserInput",
-    "msg": "test user input"
-  },
-  "2017-12-15 11:37:22.305": {
-    "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "login", 
-    "msg": "plutolin@oringnet.com login",
-  }
-}
-```
-
-**10-01** Get News of MagiConnect (MagiConnect system include below 4 action or more)
+**09-01** Get News of MagiConnect (MagiConnect system include below 4 action or more)
 ```
 [GET] /v1/news
 ```
@@ -769,7 +673,7 @@ Example Response Body
 ```
 
 
-**10-02** Download News of MagiConnect
+**09-02** Download News of MagiConnect
 ```
 [GET] /v1/news/download
 ```
@@ -780,7 +684,7 @@ Download the filename of last timestamp
 example: News_2017-12-15_11:37:22.305.tar
 ```
 
-**10-03** Get filter News of MagiConnect system
+**09-03** Get filter News of MagiConnect system
 ```
 [GET] /v1/news?level=info&action=release&start=YYYYMMDDhhmmss&end=YYYYMMDDhhmmss
 ```
