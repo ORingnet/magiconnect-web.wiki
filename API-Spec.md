@@ -530,31 +530,31 @@ Example Response Body
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
     "action": "add", 
-    "msg": "add by plutolin@oringnet.com", 
+    "msg": "add by plutolin@oringnet.com"
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "connect", 
-    "msg": "connect by plutolin@oringnet.com", 
+    "msg": "connect by plutolin@oringnet.com"
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
     "level" : "INFO"
     "action": "disconnect", 
-    "msg": "disconnect by plutolin@oringnet.com", 
+    "msg": "disconnect by plutolin@oringnet.com"
   },
   "2017-12-15 10:37:22.305": {
     "timestamp": "2017-12-15 10:37:22.305",
     "level" : "INFO"
     "action": "updata", 
-    "msg": "update by plutolin@oringnet.com", 
+    "msg": "update by plutolin@oringnet.com"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
     "action": "delete", 
-    "msg": "delete by felixliu@oringnet.com", 
+    "msg": "delete by felixliu@oringnet.com"
   }
 }
 ```
@@ -572,7 +572,7 @@ example: Log_2017-12-15_11:37:22.305.tar
 
 **08-03** Get filter machine log of mach_id
 ```
-[GET] /v1/machines/:mach_id/logs?level=info&action=connect
+[GET] /v1/machines/:mach_id/logs?level=info&action=connect&start=YYYYMMDDhhmmss&end=YYYYMMDDhhmmss
 ```
 
 Example Response Body
@@ -582,7 +582,7 @@ Example Response Body
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "connect", 
-    "msg": "connect by plutolin@oringnet.com", 
+    "msg": "connect by plutolin@oringnet.com"
   }
 }
 ```
@@ -599,13 +599,13 @@ Example Response Body
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
     "action": "login", 
-    "msg": "plutolin@oringnet.com login", 
+    "msg": "plutolin@oringnet.com login"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
     "action": "logout", 
-    "msg": "plutolin@oringnet.com logout", 
+    "msg": "plutolin@oringnet.com logout"
   }
 }
 ```
@@ -623,7 +623,7 @@ example: Note_2017-12-15_11:37:22.305.tar
 
 **09-03** Get filter account notes of acc_mail
 ```
-[GET] /v1/account_info/:acc_mail/notes?level=info&action=login
+[GET] /v1/account_info/:acc_mail/notes?level=info&action=login&start=YYYYMMDDhhmmss&end=YYYYMMDDhhmmss
 ```
 
 Example Response Body
@@ -633,13 +633,52 @@ Example Response Body
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "login", 
-    "msg": "plutolin@oringnet.com login", 
+    "msg": "plutolin@oringnet.com login"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
     "action": "login", 
-    "msg": "plutolin@oringnet.com login", 
+    "msg": "plutolin@oringnet.com login"
+  }
+}
+```
+
+**09-04** Add account notes of acc_mail
+```
+[POST] /v1/account_info/:acc_mail/notes
+```
+
+Example Request Body
+```
+{
+  "timestamp" : "2017-12-15 01:13:22.305",
+  "level" : "INFO",
+  "action": "UserInput",
+  "msg": "test user input"
+}
+```
+
+Example Response Body
+```
+{
+  "2017-12-14 23:37:22.305": {
+    "timestamp": "2017-12-14 23:37:22.305",
+    "level" : "INFO"
+    "action": "login", 
+    "msg": "plutolin@oringnet.com login" 
+  },
+  "2017-12-15 01:13:22.305": {
+    "timestamp" : "2017-12-15 01:13:22.305",
+    "level" : "INFO",
+    "action": "UserInput",
+    "msg": "test user input"
+  },
+  "2017-12-15 11:37:22.305": {
+    "timestamp": "2017-12-15 11:37:22.305",
+    "level" : "INFO"
+    "action": "login", 
+    "msg": "plutolin@oringnet.com login",
   }
 }
 ```
@@ -656,25 +695,25 @@ Example Response Body
     "timestamp": "2017-12-14 23:36:22.305",
     "level" : "INFO"
     "action": "release", 
-    "msg": "release new feature xxx at 2017-12-12 00:00:00", 
+    "msg": "release new feature xxx at 2017-12-12 00:00:00"
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "fix", 
-    "msg": "bug fix xxx feature at 2017-12-13 00:00:00", 
+    "msg": "bug fix xxx feature at 2017-12-13 00:00:00"
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
     "level" : "INFO"
     "action": "alarm", 
-    "msg": "system alarm xxxxx event", 
+    "msg": "system alarm xxxxx event"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
     "action": "maintain", 
-    "msg": "system maintain start at 2017-12-21 00:00:00", 
+    "msg": "system maintain start at 2017-12-21 00:00:00"
   }
 }
 ```
@@ -693,7 +732,7 @@ example: News_2017-12-15_11:37:22.305.tar
 
 **10-03** Get filter News of MagiConnect system
 ```
-[GET] /v1/news?level=info&action=release
+[GET] /v1/news?level=info&action=release&start=YYYYMMDDhhmmss&end=YYYYMMDDhhmmss
 ```
 
 Example Response Body
@@ -703,13 +742,13 @@ Example Response Body
     "timestamp": "2017-12-14 23:37:22.305",
     "level" : "INFO"
     "action": "release", 
-    "msg": "release new feature xxx", 
+    "msg": "release new feature xxx"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
     "level" : "INFO"
     "action": "release", 
-    "msg": "release new feature xxx", 
+    "msg": "release new feature xxx"
   }
 }
 ```
