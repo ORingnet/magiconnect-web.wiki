@@ -119,21 +119,6 @@ Example Response body
 [POST] /v1/machines?mach_name=xxx&mach_connBy=xxx&mach_status=xxx&mach_mac_address=xxx&mach_LngLat=xxx&mach_descr=xxx&mach_country=xxx&mach_city=xxx&mach_remark=xxx
 ```
 
-Example Request Body
-```
-{
-  "mach_name":None,
-  "mach_connBy": "felixliu@oringnet", 
-  "mach_status": "Off-Line", 
-  "mach_mac_address":None,
-  "mach_LngLat":None,
-  "mach_descr":None,
-  "mach_country":None,
-  "mach_city":None,
-  "mach_remark":None
-}
-```
-
 Example Response body  
 ```json
 {
