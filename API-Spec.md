@@ -56,7 +56,6 @@ Example Response body
 Example Request Body
 ```
 {
-  "mach_id":"I am uniqueness", 
   "mach_name":"xxxx",
   "mach_mac_address":"xxxx",
   "mach_connect_type":"xxxx",
