@@ -358,7 +358,7 @@ Example Response body
     "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
-    "mach_connBy": "back to None", 
+    "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id": "demo_mach_xxxx", 
     "mach_name": "xxxx", 
@@ -576,7 +576,7 @@ Example Response body
 redirect to home.html
 ```
 
-**08-01** Get machine log of mach_id (machine log include below 5 action or more)
+**08-01** Get machine log of mach_id (level include:INFO, WARNING, ERROR, CRITICAL. machine log include below 5 action or more)
 ```
 [GET] /v1/machines/:mach_id/logs
 ```
@@ -645,7 +645,7 @@ Example Response Body
 }
 ```
 
-**09-01** Get News of MagiConnect (MagiConnect system include below 4 action or more)
+**09-01** Get News of MagiConnect (level include:INFO, CRITICAL. MagiConnect system include below 4 action or more)
 ```
 [GET] /v1/news
 ```
