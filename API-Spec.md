@@ -279,10 +279,14 @@ Example Response Body
 [GET] /v1/machines/:mach_id/connect
 ```
 
+```
+[GET] /v1/machines/demo_mach_xxxx/connect
+```
+
 Example Response body  
 ```json
 {
-  "demo_mach_gateway": {
+  "SkS5_t9PM": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id": "SkS5_t9PM", 
@@ -296,7 +300,7 @@ Example Response body
   "demo_mach_oooo": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
+    "mach_id": "demo_mach_oooo", 
     "mach_name": "IMG-4312-4G", 
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
@@ -307,7 +311,7 @@ Example Response body
   "demo_mach_xxxx": {
     "mach_connBy": "felixliu@oringnet.com", 
     "mach_status": "Change to Connected", 
-    "mach_id": "I am uniqueness", 
+    "mach_id": "demo_mach_xxxx", 
     "mach_name": "xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
@@ -319,14 +323,19 @@ Example Response body
 ```
 
 **04-02** disconnect machines of mach_id
+
 ```
 [GET] /v1/machines/:mach_id/disconnect
+```
+
+```
+[GET] /v1/machines/demo_mach_xxxx/disconnect
 ```
 
 Example Response body  
 ```json
 {
-  "demo_mach_gateway": {
+  "SkS5_t9PM": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id": "SkS5_t9PM", 
@@ -340,7 +349,7 @@ Example Response body
   "demo_mach_oooo": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
+    "mach_id": "demo_mach_oooo", 
     "mach_name": "IMG-4312-4G", 
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
@@ -350,8 +359,8 @@ Example Response body
   },
   "demo_mach_xxxx": {
     "mach_connBy": "back to None", 
-    "mach_status": "Change to Disconnect", 
-    "mach_id": "I am uniqueness", 
+    "mach_status": "On-Line", 
+    "mach_id": "demo_mach_xxxx", 
     "mach_name": "xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_LngLat": "0,0",
