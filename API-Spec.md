@@ -1,5 +1,5 @@
 ## Server info
-- origin: `http://211.75.8.115:18087/api`  
+- origin: `http://demo.magiconnect.oringnet.cloud:18087/api`  
 
 
 ## Overview
@@ -109,13 +109,13 @@ Example Response body
 
 **02-03** filter machines   
 ```
-[POST] /v1/machines?mach_connBy=felixliu@oringnet&mach_status=Off-Line
+[POST] /v1/machines?mach_connBy=felixliu@oringnet&mach_status=Off-Line/
 ```
 ```
-[POST] /v1/machines?mach_name=mach_test_1&mach_country=taiwan
+[POST] /v1/machines?mach_name=mach_test_1&mach_country=taiwan/
 ```
 ```
-[POST] /v1/machines?mach_name=xxx&mach_connBy=xxx&mach_status=xxx&mach_mac_address=xxx&mach_LngLat=xxx&mach_descr=xxx&mach_country=xxx&mach_city=xxx&mach_remark=xxx
+[POST] /v1/machines?mach_name=xxx&mach_connBy=xxx&mach_status=xxx&mach_mac_address=xxx&mach_LngLat=xxx&mach_descr=xxx&mach_country=xxx&mach_city=xxx&mach_remark=xxx/
 ```
 
 Example Response body  
@@ -181,7 +181,7 @@ Example Response Body
 
 **03-02** modify information about machine mach_id
 ```
-[POST] /v1/machines/:mach_id
+[POST] /v1/machines/:mach_id/
 ```
 
 Example Request Body
@@ -402,7 +402,7 @@ Example Response Body
 
 **05-02** Add a devices from machines of mach_id
 ```
-[POST] /v1/machines/:mach_id/devices
+[POST] /v1/machines/:mach_id/devices/
 ```
 
 Example Request Body
@@ -472,7 +472,7 @@ Example Response Body
 
 **06-02** modify devices_id of devices from machines of mach_id
 ```
-[POST] /v1/machines/:mach_id/devices/:device_id
+[POST] /v1/machines/:mach_id/devices/:device_id/
 ```
 
 Example Request Body
@@ -642,7 +642,7 @@ Example Response Body
     "action": "connect", 
     "msg": "connect by plutolin@oringnet.com"
   }
-}
+}7
 ```
 
 **09-01** Get News of MagiConnect (level include:INFO, CRITICAL. MagiConnect system include below 4 action or more)
