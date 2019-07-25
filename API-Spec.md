@@ -33,7 +33,9 @@ Example Response body
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
@@ -44,7 +46,9 @@ Example Response body
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   }
 }
 ```
@@ -175,7 +179,9 @@ Example Response Body
   "mach_country":"xxxx",
   "mach_city":"xxxx",
   "mach_sn":"xxxx",
-  "mach_remark":"ooooo"
+  "mach_remark":"ooooo",
+  "mach_wanip":"xxxx",
+  "mach_lanip":"ooooo"
 }
 ```
 
@@ -317,7 +323,9 @@ Example Response body
     "mach_LngLat": "0,0",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   }
 }
 ```
