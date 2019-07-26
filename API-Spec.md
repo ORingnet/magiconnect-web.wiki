@@ -282,11 +282,11 @@ Example Response Body
 
 **04-01** connect machines of mach_id
 ```
-[GET] /v1/machines/:mach_id/connect
+[GET] /v1/machines/:mach_id/connect/
 ```
 
 ```
-[GET] /v1/machines/demo_mach_xxxx/connect
+[GET] /v1/machines/demo_mach_xxxx/connect/
 ```
 
 Example Response body  
