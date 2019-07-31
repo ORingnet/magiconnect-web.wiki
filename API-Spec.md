@@ -26,12 +26,12 @@ Example Response body
 ```json
 {
   "demo_mach_gateway": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
+    "mach_connBy": "None",
+    "mach_status": "On-Line",
+    "mach_id": "SkS5_t9PM",
     "mach_name": "IMG-4312-4G",
-    "mach_sn":"xxxxx", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_sn":"xxxxx",
+    "mach_descr": "IMG-4312-4G, EU Band",
     "mach_lng": "23",
     "mach_lat": "23",
     "mach_country":"xxxx",
@@ -39,12 +39,12 @@ Example Response body
     "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
+    "mach_connBy": "None",
+    "mach_status": "On-Line",
+    "mach_id": "I am uniqueness",
     "mach_name": "IMG-4312-4G",
-    "mach_sn":"xxxx", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
+    "mach_sn":"xxxx",
+    "mach_descr": "IMG-4312-4G, EU Band",
     "mach_lng": "23",
     "mach_lat": "23",
     "mach_country":"xxxx",
@@ -99,7 +99,9 @@ Example Response body
 Example Response Body
 ```
 {
-  "mach_id":"I am uniqueness", 
+  "mach_connBy": "None",
+  "mach_status": "On-Line",
+  "mach_id":"I am uniqueness",
   "mach_name":"xxxx",
   "mach_mac_address":"xxxx",
   "mach_connect_type":"xxxx",
