@@ -28,28 +28,27 @@ Example Response body
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
+    "mach_name": "IMG-4312-4G",
+    "mach_sn":"xxxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo",
-    "mach_wanip":"xxxx",
-    "mach_lanip":"ooooo"
+    "mach_remark":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id": "I am uniqueness", 
-    "mach_name": "IMG-4312-4G", 
+    "mach_name": "IMG-4312-4G",
+    "mach_sn":"xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo",
-    "mach_wanip":"xxxx",
-    "mach_lanip":"ooooo"
-  }
+    "mach_remark":"ooooo"
 }
 ```
 **02-02** Add machines   
@@ -63,7 +62,8 @@ Example Request Body
   "mach_name":"xxxx",
   "mach_mac_address":"xxxx",
   "mach_connect_type":"xxxx",
-  "mach_LngLat":"xxxx",
+  "mach_lng": "23",
+  "mach_lat": "23",
   "mach_descr":"xxxx",
   "mach_country":"xxxx",
   "mach_city":"xxxx",
@@ -75,35 +75,14 @@ Example Request Body
 Example Response body  
 ```json
 {
-  "demo_mach_gateway": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  },
-  "demo_mach_oooo": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  },
-  "demo_mach_xxxx": {
+  "mach_id_from_PaaS": {
     "mach_connBy": "None", 
     "mach_status": "Off-Line", 
     "mach_id": "I am uniqueness", 
     "mach_name": "xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo"
@@ -131,7 +110,8 @@ Example Response body
     "mach_id": "SkS5_t9PM", 
     "mach_name": "IMG-4312-4G", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo"
@@ -142,7 +122,8 @@ Example Response body
     "mach_id": "I am uniqueness", 
     "mach_name": "IMG-4312-4G", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo"
@@ -153,7 +134,8 @@ Example Response body
     "mach_id": "I am uniqueness", 
     "mach_name": "xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo"
@@ -174,7 +156,8 @@ Example Response Body
   "mach_name":"xxxx",
   "mach_mac_address":"xxxx",
   "mach_connect_type":"xxxx",
-  "mach_LngLat":"xxxx",
+  "mach_lng": "23",
+  "mach_lat": "23",
   "mach_descr":"xxxx",
   "mach_country":"xxxx",
   "mach_city":"xxxx",
@@ -197,7 +180,8 @@ Example Request Body
   "mach_name":"new name",
   "mach_mac_address":"new address",
   "mach_connect_type":"new connect type",
-  "mach_LngLat":"new Lng & Lat",
+  "mach_lng": "23",
+  "mach_lat": "23",
   "mach_descr":"new descr",
   "mach_country":"new country",
   "mach_city":"new city",
@@ -209,40 +193,19 @@ Example Request Body
 Example Response body  
 ```json
 {
-  "demo_mach_gateway": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  },
-  "demo_mach_oooo": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  },
-  "demo_mach_xxxx": {
+  "old mach_id": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
     "mach_id":"old mach_id",  
     "mach_mac_address":"new address",
     "mach_connect_type":"new connect type",
-    "mach_LngLat":"new Lng & Lat",
+    "mach_lng": "23",
+    "mach_lat": "23",
     "mach_descr":"new descr",
     "mach_country":"new country",
     "mach_city":"new city",
     "mach_sn":"new sn",
-    "mach_remark":"new ooooo"
+    "mach_remark":"new remark"
   }
 }
 ```
@@ -255,28 +218,7 @@ Example Response body
 Example Response Body
 ```
 {
-  "demo_mach_gateway": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  },
-  "demo_mach_oooo": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "I am uniqueness", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
-  }
+  "message":"ok"
 }
 ```
 
@@ -294,38 +236,18 @@ Example Response body
 {
   "SkS5_t9PM": {
     "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_status": "Change to On-Line", 
+    "mach_id": "SkS5_t9PM"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "demo_mach_oooo", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_id": "demo_mach_oooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "felixliu@oringnet.com", 
     "mach_status": "Change to Connected", 
-    "mach_id": "demo_mach_xxxx", 
-    "mach_name": "xxxx", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo",
-    "mach_wanip":"xxxx",
-    "mach_lanip":"ooooo"
+    "mach_id": "demo_mach_xxxx"
   }
 }
 ```
@@ -346,35 +268,17 @@ Example Response body
   "SkS5_t9PM": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_id": "SkS5_t9PM"
   },
   "demo_mach_oooo": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "demo_mach_oooo", 
-    "mach_name": "IMG-4312-4G", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_id": "demo_mach_oooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
-    "mach_id": "demo_mach_xxxx", 
-    "mach_name": "xxxx", 
-    "mach_descr": "IMG-4312-4G, EU Band", 
-    "mach_LngLat": "0,0",
-    "mach_country":"xxxx",
-    "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_id": "demo_mach_xxxx"
   }
 }
 ```
@@ -391,8 +295,8 @@ Example Response Body
     "device_name" : "demo_device",
     "device_ip" : "192.168.0.1",
     "device_mask":"255.255.255.0",
-    "device_descr":"Demo For MagiConnect",
-    "device_info":"Info for demo device",
+    "device_descr":"Description for PLC",
+    "device_type":"PLC",
     "device_proto":"9999",
     "mach_id" : "SkS5_t9PM"
   },
@@ -401,7 +305,16 @@ Example Response Body
     "device_ip" : "192.168.0.2",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for camera",
-    "device_info":"Info for camera",
+    "device_type":"IPCAM",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  },
+  "device_id_3":{
+    "device_name" : "demo_camera",
+    "device_ip" : "192.168.0.2",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for HMI",
+    "device_type":"HMI",
     "device_proto":"8888",
     "mach_id" : "SkS5_t9PM"
   }
@@ -420,7 +333,7 @@ Example Request Body
   "device_ip" : "192.168.0.3",
   "device_mask":"255.255.255.0",
   "device_descr":"Description for new device",
-  "device_info":"Info for new device",
+  "device_type":"HMI",
   "device_proto":"8888",
   "mach_id" : "SkS5_t9PM"
 }
@@ -429,30 +342,12 @@ Example Request Body
 Example Response body
 ```json
 {
-  "device_id_1":{
-    "device_name" : "demo_device",
-    "device_ip" : "192.168.0.1",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Demo For MagiConnect",
-    "device_info":"Info for demo device",
-    "device_proto":"9999",
-    "mach_id" : "SkS5_t9PM"
-  },
-  "device_id_2":{
-    "device_name" : "demo_camera",
-    "device_ip" : "192.168.0.2",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Description for camera",
-    "device_info":"Info for camera",
-    "device_proto":"8888",
-    "mach_id" : "SkS5_t9PM"
-  },
-  "device_id_3_by_backend_give":{
+  "device_id_from_PaaS":{
     "device_name" : "new_device",
     "device_ip" : "192.168.0.3",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for new device",
-    "device_info":"Info for new device",
+    "device_type":"HMI",
     "device_proto":"8888",
     "mach_id" : "SkS5_t9PM"
   }
@@ -467,14 +362,15 @@ Example Response body
 Example Response Body
 ```
 {
-  "device_name" : "demo_device",
-  "device_ip" : "192.168.0.1",
-  "device_mask":"255.255.255.0",
-  "device_descr":"Demo For MagiConnect",
-  "device_info":"Info for demo device",
-  "device_proto":"9999",
-  "device_id": "device_id",
-  "mach_id" : "SkS5_t9PM"
+  "device_id":{
+    "device_name" : "deivce name",
+    "device_ip" : "192.168.0.3",
+    "device_mask":"255.255.255.0",
+    "device_descr":"Description for get devices id deivce",
+    "device_type":"HMI",
+    "device_proto":"8888",
+    "mach_id" : "SkS5_t9PM"
+  }
 }
 ```
 
@@ -490,7 +386,7 @@ Example Request Body
   "device_ip" : "modify_ip",
   "device_mask":"modify_mask",
   "device_descr":"Description for modify device",
-  "device_info":"Info for modify device",
+  "device_type":"PC",
   "device_proto":"8888",
   "device_id": "device_id",
   "mach_id" : "SkS5_t9PM"
@@ -500,32 +396,12 @@ Example Request Body
 Example Response body
 ```json
 {
-  "device_id_1":{
-    "device_name" : "demo_device",
-    "device_ip" : "192.168.0.1",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Demo For MagiConnect",
-    "device_info":"Info for demo device",
-    "device_proto":"9999",
-    "device_id": "device_id_1",
-    "mach_id" : "SkS5_t9PM"
-  },
-  "device_id_2":{
-    "device_name" : "demo_camera",
-    "device_ip" : "192.168.0.2",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Description for camera",
-    "device_info":"Info for camera",
-    "device_proto":"8888",
-    "device_id": "device_id_2",
-    "mach_id" : "SkS5_t9PM"
-  },
   "device_id":{
     "device_name" : "modify_device_name",
     "device_ip" : "modify_ip",
     "device_mask":"modify_mask",
     "device_descr":"Description for modify device",
-    "device_info":"Info for modify device",
+    "device_type":"PC",
     "device_proto":"8888",
     "device_id": "device_id",
     "mach_id" : "SkS5_t9PM"
@@ -541,26 +417,7 @@ Example Response body
 Example Response body
 ```json
 {
-  "device_id_1":{
-    "device_name" : "demo_device",
-    "device_ip" : "192.168.0.1",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Demo For MagiConnect",
-    "device_info":"Info for demo device",
-    "device_proto":"9999",
-    "device_id": "device_id_1",
-    "mach_id" : "SkS5_t9PM"
-  },
-  "device_id_2":{
-    "device_name" : "demo_camera",
-    "device_ip" : "192.168.0.2",
-    "device_mask":"255.255.255.0",
-    "device_descr":"Description for camera",
-    "device_info":"Info for camera",
-    "device_proto":"8888",
-    "device_id": "device_id_2",
-    "mach_id" : "SkS5_t9PM"
-  }
+  "message":"ok"
 }
 ```
 
