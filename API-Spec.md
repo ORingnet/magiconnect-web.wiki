@@ -1,5 +1,6 @@
 ## Server info
 - origin: `http://demo.magiconnect.oringnet.cloud:18087/api`  
+- origin: `http://demo.magiconnect.oringnet.cloud:18085/api`  
 
 
 ## Overview
