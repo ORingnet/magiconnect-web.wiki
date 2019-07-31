@@ -34,9 +34,13 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band",
     "mach_lng": "23",
     "mach_lat": "23",
+    "mach_mac_address":"xxxx",
+    "mach_connect_type":"xxxx",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None",
@@ -47,9 +51,13 @@ Example Response body
     "mach_descr": "IMG-4312-4G, EU Band",
     "mach_lng": "23",
     "mach_lat": "23",
+    "mach_mac_address":"xxxx",
+    "mach_connect_type":"xxxx",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
 }
 ```
 **02-02** Add machines   
@@ -79,14 +87,19 @@ Example Response body
   "mach_id_from_PaaS": {
     "mach_connBy": "None", 
     "mach_status": "Off-Line", 
-    "mach_id": "I am uniqueness", 
-    "mach_name": "xxxx", 
+    "mach_id": "I am uniqueness",
+    "mach_name": "xxxx",
+    "mach_sn": "xxxx", 
     "mach_descr": "IMG-4312-4G, EU Band", 
     "mach_lng": "23",
     "mach_lat": "23",
+    "mach_mac_address":"xxxx",
+    "mach_connect_type":"xxxx",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
-    "mach_remark":"ooooo"
+    "mach_remark":"ooooo",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   }
 }
 ```
@@ -144,17 +157,20 @@ Example Response body
 {
   "old mach_id": {
     "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id":"old mach_id",  
-    "mach_mac_address":"new address",
-    "mach_connect_type":"new connect type",
+    "mach_status": "On-Line",
+    "mach_id":"old mach_id",
+    "mach_name":"new mach_name",
+    "mach_sn":"new sn",
     "mach_lng": "23",
     "mach_lat": "23",
     "mach_descr":"new descr",
+    "mach_mac_address":"new address",
+    "mach_connect_type":"new connect type",
     "mach_country":"new country",
     "mach_city":"new city",
-    "mach_sn":"new sn",
-    "mach_remark":"new remark"
+    "mach_remark":"new remark",
+    "mach_wanip":"xxxx",
+    "mach_lanip":"ooooo"
   }
 }
 ```
@@ -183,16 +199,6 @@ Example Response Body
 Example Response body  
 ```json
 {
-  "SkS5_t9PM": {
-    "mach_connBy": "None", 
-    "mach_status": "Change to On-Line", 
-    "mach_id": "SkS5_t9PM"
-  },
-  "demo_mach_oooo": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "demo_mach_oooo"
-  },
   "demo_mach_xxxx": {
     "mach_connBy": "felixliu@oringnet.com", 
     "mach_status": "Change to Connected", 
@@ -214,16 +220,6 @@ Example Response body
 Example Response body  
 ```json
 {
-  "SkS5_t9PM": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "SkS5_t9PM"
-  },
-  "demo_mach_oooo": {
-    "mach_connBy": "None", 
-    "mach_status": "On-Line", 
-    "mach_id": "demo_mach_oooo"
-  },
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
