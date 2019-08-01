@@ -4,6 +4,14 @@
 
 
 ## Overview
+**00-00** Get account information from PaaS
+```
+[GET] /v1/home/
+```
+Response body
+```
+Redirect to API:07-01
+```
 
 **01-01** Get account information from PaaS
 ```
@@ -116,14 +124,14 @@ Example Response Body
   "mach_status": "On-Line",
   "mach_id":"I am uniqueness",
   "mach_name":"xxxx",
-  "mach_mac_address":"xxxx",
-  "mach_connect_type":"xxxx",
+  "mach_sn":"xxxx",
+  "mach_descr":"xxxx",
   "mach_lng": "23",
   "mach_lat": "23",
-  "mach_descr":"xxxx",
+  "mach_mac_address":"xxxx",
+  "mach_connect_type":"xxxx",
   "mach_country":"xxxx",
   "mach_city":"xxxx",
-  "mach_sn":"xxxx",
   "mach_remark":"ooooo",
   "mach_wanip":"xxxx",
   "mach_lanip":"ooooo"
@@ -201,7 +209,9 @@ Example Response body
 {
   "demo_mach_xxxx": {
     "mach_connBy": "felixliu@oringnet.com", 
-    "mach_status": "Change to Connected", 
+    "mach_status": "Change to Connected",
+    "mach_wanip":"211.75.8.115",
+    "mach_lanip":"192.168.10.8",
     "mach_id": "demo_mach_xxxx"
   }
 }
@@ -223,6 +233,8 @@ Example Response body
   "demo_mach_xxxx": {
     "mach_connBy": "None", 
     "mach_status": "On-Line", 
+    "mach_wanip":"",
+    "mach_lanip":"",
     "mach_id": "demo_mach_xxxx"
   }
 }
@@ -238,7 +250,7 @@ Example Response Body
 {
   "device_id_1":{
     "device_name" : "demo_device",
-    "device_ip" : "192.168.0.1",
+    "device_ip" : "192.168.10.1",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for PLC",
     "device_type":"PLC",
@@ -247,7 +259,7 @@ Example Response Body
   },
   "device_id_2":{
     "device_name" : "demo_camera",
-    "device_ip" : "192.168.0.2",
+    "device_ip" : "192.168.10.2",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for camera",
     "device_type":"IPCAM",
@@ -256,7 +268,7 @@ Example Response Body
   },
   "device_id_3":{
     "device_name" : "demo_camera",
-    "device_ip" : "192.168.0.2",
+    "device_ip" : "192.168.10.2",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for HMI",
     "device_type":"HMI",
@@ -275,7 +287,7 @@ Example Request Body
 ```
 {
   "device_name" : "new_device",
-  "device_ip" : "192.168.0.3",
+  "device_ip" : "192.168.10.3",
   "device_mask":"255.255.255.0",
   "device_descr":"Description for new device",
   "device_type":"HMI",
@@ -289,7 +301,7 @@ Example Response body
 {
   "device_id_from_PaaS":{
     "device_name" : "new_device",
-    "device_ip" : "192.168.0.3",
+    "device_ip" : "192.168.10.3",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for new device",
     "device_type":"HMI",
@@ -309,7 +321,7 @@ Example Response Body
 {
   "device_id":{
     "device_name" : "deivce name",
-    "device_ip" : "192.168.0.3",
+    "device_ip" : "192.168.10.3",
     "device_mask":"255.255.255.0",
     "device_descr":"Description for get devices id deivce",
     "device_type":"HMI",
