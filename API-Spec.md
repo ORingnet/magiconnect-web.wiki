@@ -524,14 +524,14 @@ Example Response Body
 {
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "release", 
+    "level" : "INFO",
+    "action": "release",
     "msg": "release new feature xxx"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "release", 
+    "level" : "INFO",
+    "action": "release",
     "msg": "release new feature xxx"
   }
 }
