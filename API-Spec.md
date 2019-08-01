@@ -408,32 +408,32 @@ Example Response Body
 {
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
-    "level" : "INFO"
-    "action": "add", 
+    "level" : "INFO",
+    "action": "add",
     "msg": "add by plutolin@oringnet.com"
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "connect", 
+    "level" : "INFO",
+    "action": "connect",
     "msg": "connect by plutolin@oringnet.com"
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
-    "level" : "INFO"
-    "action": "disconnect", 
+    "level" : "INFO",
+    "action": "disconnect",
     "msg": "disconnect by plutolin@oringnet.com"
   },
   "2017-12-15 10:37:22.305": {
     "timestamp": "2017-12-15 10:37:22.305",
-    "level" : "INFO"
-    "action": "updata", 
+    "level" : "INFO",
+    "action": "updata",
     "msg": "update by plutolin@oringnet.com"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "delete", 
+    "level" : "INFO",
+    "action": "delete",
     "msg": "delete by felixliu@oringnet.com"
   }
 }
@@ -460,8 +460,8 @@ Example Response Body
 {
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "connect", 
+    "level" : "INFO",
+    "action": "connect",
     "msg": "connect by plutolin@oringnet.com"
   }
 }7
@@ -477,26 +477,26 @@ Example Response Body
 {
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
-    "level" : "INFO"
-    "action": "release", 
+    "level" : "INFO",
+    "action": "release",
     "msg": "release new feature xxx at 2017-12-12 00:00:00"
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO"
-    "action": "fix", 
+    "level" : "INFO",
+    "action": "fix",
     "msg": "bug fix xxx feature at 2017-12-13 00:00:00"
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
-    "level" : "INFO"
-    "action": "alarm", 
+    "level" : "INFO",
+    "action": "alarm",
     "msg": "system alarm xxxxx event"
   },
   "2017-12-15 11:37:22.305": {
     "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO"
-    "action": "maintain", 
+    "level" : "INFO",
+    "action": "maintain",
     "msg": "system maintain start at 2017-12-21 00:00:00"
   }
 }
