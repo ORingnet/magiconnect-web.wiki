@@ -447,7 +447,7 @@ Example Response Body
 Example Response Body
 ```
 Download the filename of last timestamp
-example: Log_2017-12-15_11:37:22.305.tar
+example: mach_id_Log_2017-12-15_11:37:22.305.tar
 ```
 
 **08-03** Get filter machine log of mach_id
