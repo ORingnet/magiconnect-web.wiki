@@ -536,3 +536,15 @@ Example Response Body
   }
 }
 ```
+
+**10-01** Register PC utility tool for connection use.
+```
+[GET] /v1/utility/register/
+```
+
+Example Response Body
+```
+{
+  "id":"uRf79t2ZR"
+}
+```
