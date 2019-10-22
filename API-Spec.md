@@ -44,6 +44,7 @@ Example Response body
     "mach_lat": "23",
     "mach_mac_address":"xxxx",
     "mach_connect_type":"xxxx",
+    "mach_connect_mode":"TUN",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo",
@@ -61,6 +62,7 @@ Example Response body
     "mach_lat": "23",
     "mach_mac_address":"xxxx",
     "mach_connect_type":"xxxx",
+    "mach_connect_mode":"TAP",
     "mach_country":"xxxx",
     "mach_city":"xxxx",
     "mach_remark":"ooooo",
@@ -94,12 +96,12 @@ Example Response body
 ```json
 {
   "mach_id_from_PaaS": {
-  "mach_connBy": "None", 
-  "mach_status": "Off-Line", 
+  "mach_connBy": "None",
+  "mach_status": "Off-Line",
   "mach_id": "I am uniqueness",
   "mach_name": "xxxx",
-  "mach_sn": "xxxx", 
-  "mach_descr": "IMG-4312-4G, EU Band", 
+  "mach_sn": "xxxx",
+  "mach_descr": "IMG-4312-4G, EU Band",
   "mach_lng": "23",
   "mach_lat": "23",
   "mach_mac_address":"xxxx",
@@ -551,5 +553,17 @@ Example Response Body
 ```
 {
   "id":"uRf79t2ZR"
+}
+```
+
+**10-02** Check PC utility tool connection status.
+```
+[GET] /v1/utility/
+```
+
+Example Response Body
+```
+{
+  "user_status":"On-Line"
 }
 ```
