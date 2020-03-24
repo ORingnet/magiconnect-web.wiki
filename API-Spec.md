@@ -567,3 +567,13 @@ Example Response Body
   "user_status":"On-Line"
 }
 ```
+
+**10-03** Download PC user utility tool
+```
+[GET] /v1/utility/download/
+```
+
+Example Response Body
+```
+Get magiConnectSetup.exe for windows 64 bits
+```
