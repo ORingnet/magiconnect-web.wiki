@@ -577,3 +577,13 @@ Example Response Body
 ```
 Get magiConnectSetup.exe for windows 64 bits
 ```
+
+**11-01** Download PC user utility tool
+```
+[GET] /v1/guide/download/
+```
+
+Example Response Body
+```
+Get Magiconnect_User_Guide.pdf
+```
