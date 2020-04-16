@@ -578,7 +578,7 @@ Example Response Body
 Get magiConnectSetup.exe for windows 64 bits
 ```
 
-**11-01** Download PC user utility tool
+**11-01** Download MagiConnect user Guide
 ```
 [GET] /v1/guide/download/
 ```
