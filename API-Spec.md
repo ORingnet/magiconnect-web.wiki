@@ -1,6 +1,6 @@
 ## Server info
-- origin[development]: `http://magiconnect.oringnet.cloud:18087/api`
-- origin[Production]: `http://magiconnect.oringnet.cloud:18085/api`
+- origin[development]: `http://api.magiconnect.oringnet.cloud:18087/api`
+- origin[Production]: `http://api.magiconnect.oringnet.cloud:18085/api`
 
 
 ## Overview
