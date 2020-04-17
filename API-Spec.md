@@ -1,6 +1,6 @@
 ## Server info
-- origin: `http://demo.magiconnect.oringnet.cloud:18087/api`  
-- origin: `http://demo.magiconnect.oringnet.cloud:18085/api`  
+- origin[development]: `http://magiconnect.oringnet.cloud:18087/api`  
+- origin[Production]: `http://magiconnect.oringnet.cloud:18085/api`  
 
 
 ## Overview
@@ -585,5 +585,5 @@ Get magiConnectSetup.exe for windows 64 bits
 
 Example Response Body
 ```
-Get Magiconnect_User_Guide.pdf
+Get MagiConnect_User_Guide.pdf
 ```
