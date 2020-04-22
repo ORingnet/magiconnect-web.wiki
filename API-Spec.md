@@ -49,7 +49,9 @@ Example Response body
     "mach_city":"xxxx",
     "mach_remark":"ooooo",
     "mach_wanip":"xxxx",
-    "mach_lanip":"ooooo"
+    "mach_lanip":"ooooo",
+    "check_connection_info": 1,
+    "connection_info": "[WARNING] xxx connection not successful"
   },
   "demo_mach_xxxx": {
     "mach_connBy": "None",
@@ -67,7 +69,9 @@ Example Response body
     "mach_city":"xxxx",
     "mach_remark":"ooooo",
     "mach_wanip":"xxxx",
-    "mach_lanip":"ooooo"
+    "mach_lanip":"ooooo",
+    "check_connection_info": 0,
+    "connection_info": "[WARNING] xxx connection not successful"
 }
 ```
 **02-02** Add machines   
@@ -139,7 +143,9 @@ Example Response Body
   "mach_city":"xxxx",
   "mach_remark":"ooooo",
   "mach_wanip":"xxxx",
-  "mach_lanip":"ooooo"
+  "mach_lanip":"ooooo",
+  "check_connection_info": 1,
+  "connection_info": "[WARNING] xxx connection not successful"
 }
 ```
 
@@ -586,4 +592,16 @@ Get magiConnectSetup.exe for windows 64 bits
 Example Response Body
 ```
 Get MagiConnect_User_Guide.pdf
+```
+
+**12-01** Check User seen already flag
+```
+[GET] /v1/machines/:mach_id/check_connection_info
+```
+
+Example Response Body
+```
+{
+  "check_connection_info": 1
+}
 ```
