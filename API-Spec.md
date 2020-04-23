@@ -442,12 +442,6 @@ Example Response Body
     "level" : "INFO",
     "action": "updata",
     "msg": "update by plutolin@oringnet.com"
-  },
-  "2017-12-15 11:37:22.305": {
-    "timestamp": "2017-12-15 11:37:22.305",
-    "level" : "INFO",
-    "action": "delete",
-    "msg": "delete by felixliu@oringnet.com"
   }
 }
 ```
@@ -592,16 +586,4 @@ Get magiConnectSetup.exe for windows 64 bits
 Example Response Body
 ```
 Get MagiConnect_User_Guide.pdf
-```
-
-**12-01** Check User seen already flag
-```
-[GET] /v1/machines/:mach_id/check_connection_info
-```
-
-Example Response Body
-```
-{
-  "check_connection_info": 1
-}
 ```
