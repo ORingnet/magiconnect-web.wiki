@@ -440,7 +440,7 @@ Example Response Body
   "2017-12-15 10:37:22.305": {
     "timestamp": "2017-12-15 10:37:22.305",
     "level" : "INFO",
-    "action": "updata",
+    "action": "update",
     "msg": "update by plutolin@oringnet.com"
   }
 }
