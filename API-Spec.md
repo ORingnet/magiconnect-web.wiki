@@ -432,26 +432,26 @@ Example Response Body
 {
   "2017-12-14 23:36:22.305": {
     "timestamp": "2017-12-14 23:36:22.305",
-    "level" : "INFO",
-    "action": "add",
+    "level" : 1,
+    "action": 1,
     "msg": "add by plutolin@oringnet.com"
   },
   "2017-12-14 23:37:22.305": {
     "timestamp": "2017-12-14 23:37:22.305",
-    "level" : "INFO",
-    "action": "connect",
+    "level" : 3,
+    "action": 3,
     "msg": "connect by plutolin@oringnet.com"
   },
   "2017-12-15 09:37:22.305": {
     "timestamp": "2017-12-15 09:37:22.305",
-    "level" : "INFO",
-    "action": "disconnect",
+    "level" : 1,
+    "action": 4,
     "msg": "disconnect by plutolin@oringnet.com"
   },
   "2017-12-15 10:37:22.305": {
     "timestamp": "2017-12-15 10:37:22.305",
-    "level" : "INFO",
-    "action": "update",
+    "level" : 1,
+    "action": 2,
     "msg": "update by plutolin@oringnet.com"
   }
 }
