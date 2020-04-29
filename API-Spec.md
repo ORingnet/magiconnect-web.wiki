@@ -411,11 +411,22 @@ Example Response body
 redirect to home.html
 ```
 
-**08-01** Get machine log of mach_id (level include:INFO, WARNING, ERROR, CRITICAL. machine log include below 5 action or more)
+**08-01** Get machine log of mach_id (level include:INFO, WARNING, CRITICAL, ERROR. machine log include below 4 action or more)
 ```
 [GET] /v1/machines/:mach_id/logs/
 ```
-
+```
+level
+  INFO :1
+  WARNING :2
+  CRITICAL :3
+  ERROR :4
+action
+  add :1
+  update :2
+  connect :3
+  disconnect :4
+```
 Example Response Body
 ```
 {
@@ -454,7 +465,7 @@ Example Response Body
 Example Response Body
 ```
 Download the filename of last timestamp
-example: mach_id_Log_2017-12-15_11:37:22.305.tar
+example: MagiConnect_:mach_id_:DateNow_Logs.json.tar
 ```
 
 **08-03** Get filter machine log of mach_id
