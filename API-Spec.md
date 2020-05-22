@@ -598,3 +598,15 @@ Example Response Body
 ```
 Get MagiConnect_User_Guide.pdf
 ```
+
+**12-01** Download MagiConnect user Guide
+```
+[GET] /v1/machines/:mach_id/binding/
+```
+
+Example Response Body
+```
+{
+  "binded": true/false
+}
+```
