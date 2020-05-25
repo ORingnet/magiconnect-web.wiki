@@ -599,7 +599,7 @@ Example Response Body
 Get MagiConnect_User_Guide.pdf
 ```
 
-**12-01** Download MagiConnect user Guide
+**12-01** Setting that the user will connect the mach_id by binding mechanism
 ```
 [GET] /v1/machines/:mach_id/binding/
 ```
